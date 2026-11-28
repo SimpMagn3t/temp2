@@ -1,5 +1,0 @@
-﻿symbol,status,archive,minutes_in_window,zero_volume_flat_minutes,longest_zero_volume_flat_run_minutes,zero_volume_flat_run_ge_5m,matches_btc_stall_signature
-ETHUSDT,CHECKED_LOCAL_ARCHIVE,C:\Users\SimpMagn3t\Downloads\binance_downloader_bundle (1)\raw\klines_1m\ETHUSDT\ETHUSDT-1m-2023-11.zip,99,0,0,False,False
-BNBUSDT,CHECKED_LOCAL_ARCHIVE,C:\Users\SimpMagn3t\Downloads\binance_downloader_bundle (1)\raw\klines_1m\BNBUSDT\BNBUSDT-1m-2023-11.zip,99,0,0,False,False
-SOLUSDT,CHECKED_LOCAL_ARCHIVE,C:\Users\SimpMagn3t\Downloads\binance_downloader_bundle (1)\raw\klines_1m\SOLUSDT\SOLUSDT-1m-2023-11.zip,99,0,0,False,False
-XRPUSDT,CHECKED_LOCAL_ARCHIVE,C:\Users\SimpMagn3t\Downloads\binance_downloader_bundle (1)\raw\klines_1m\XRPUSDT\XRPUSDT-1m-2023-11.zip,99,0,0,False,False
