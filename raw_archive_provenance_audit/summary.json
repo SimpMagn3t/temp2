@@ -1,0 +1,29 @@
+{
+  "data_root": "C:\\Users\\SimpMagn3t\\Downloads\\binance_downloader_bundle (1)",
+  "mismatches_csv": "C:\\Users\\SimpMagn3t\\Downloads\\binance_downloader_bundle (1)\\kline_diagnostics\\mismatching_bars.csv",
+  "mismatch_bars_audited": 35,
+  "unique_1m_timestamps_targeted": 1050,
+  "months_targeted": [
+    "2021-01",
+    "2021-05",
+    "2022-06",
+    "2022-07",
+    "2022-08",
+    "2023-08",
+    "2023-11",
+    "2024-10",
+    "2025-01",
+    "2025-08"
+  ],
+  "raw_1m_zip_archives_found": 10,
+  "target_raw_1m_rows_found": 1050,
+  "target_raw_1m_timestamps_found": 1050,
+  "raw_vs_merged_1m_check_rows": 1050,
+  "bar_reconstruction_check_rows": 35,
+  "raw_htf_zip_check_rows": 35,
+  "archive_read_errors": 0,
+  "parquet_1m": "C:\\Users\\SimpMagn3t\\Downloads\\binance_downloader_bundle (1)\\parquet\\klines_1m\\BTCUSDT.parquet",
+  "parquet_15m": "C:\\Users\\SimpMagn3t\\Downloads\\binance_downloader_bundle (1)\\parquet\\klines_15m\\BTCUSDT.parquet",
+  "parquet_1h": "C:\\Users\\SimpMagn3t\\Downloads\\binance_downloader_bundle (1)\\parquet\\klines_1h\\BTCUSDT.parquet",
+  "output_dir": "C:\\Users\\SimpMagn3t\\Downloads\\binance_downloader_bundle (1)\\raw_archive_provenance_audit"
+}
